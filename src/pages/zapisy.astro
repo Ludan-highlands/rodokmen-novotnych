@@ -6,9 +6,9 @@ import { recordList, dateKey, href } from '../lib/data.js';
 const list = [...recordList].sort((a, b) => dateKey(a.date) - dateKey(b.date));
 const kinds = [...new Set(list.map((r) => r.kindName))];
 ---
-<Base title="Zápisy z matrik">
-  <h1>Zápisy z matrik</h1>
-  <p class="lead">Matriky, rejstříky a sčítací archy v časovém pořadí. Každá karta vede na archivní snímek a uvádí dostupný přepis nebo shrnutí. Otevřené otázky jsou v přehledu <a href={pathFor('/hledame/')}>Co hledáme</a>.</p>
+<Base title="Archivní prameny">
+  <h1>Archivní prameny</h1>
+  <p class="lead">Matriky, rejstříky, sčítací archy a další archivní prameny v časovém pořadí. Každá karta vede na archivní snímek a uvádí dostupný přepis nebo shrnutí. Otevřené otázky jsou v přehledu <a href={pathFor('/hledame/')}>Co hledáme</a>.</p>
   <p class="chips">
     <button class="chip" data-k="" type="button">vše</button>
     {kinds.map((k) => <button class="chip" data-k={k} type="button">{k}</button>)}
@@ -23,7 +23,7 @@ const kinds = [...new Set(list.map((r) => r.kindName))];
           <td><a href={href.record(r.key)}>{r.title}</a><div class="small muted">{r.volume || r.vdesc}</div>
             {r.orig && (
               <details class="transcript">
-                <summary>Text z matriky a překlad</summary>
+                <summary>Přepis a české znění</summary>
                 <div class="tr-grid"><div><h4>Přepis originálu</h4><p class="tr-orig">{r.orig}</p></div><div><h4>Překlad</h4><p class="tr-cs">{r.cs}</p></div></div>
               </details>
             )}

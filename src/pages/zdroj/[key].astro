@@ -12,7 +12,7 @@ const r = records[Astro.params.key];
 const houses = addresses.filter((address) => address.record === r.key);
 ---
 <Base title={r.title} wide>
-  <p class="crumbs"><a href={pathFor('/zapisy/')}>Zápisy z matrik</a> · <span class="kind">{r.kindName}</span></p>
+  <p class="crumbs"><a href={pathFor('/zapisy/')}>Archivní prameny</a> · <span class="kind">{r.kindName}</span></p>
   <h1>{r.title}</h1>
   <p class="lead">{r.summary}</p>
   <div class="table-box"><table>

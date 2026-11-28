@@ -15,3 +15,11 @@ V křestním zápisu Anny z roku 1749 je uveden otec Pavel Matějka a matka Kate
 ## Co o životě prozradí sčítání
 
 V roce 1890 zapsali Kateřinu v čp. 6 jako výměnkářku, trvale přítomnou, se znalostí čtení. Ve stejné domácnosti žil její syn Erhard. Arch z roku 1880 ji vede jako svobodnou, arch z roku 1890 jako vdovu. [Sčítání 1880](/zdroj/skrdlovice_scitani_katerina_novotna_1880/) · [Sčítání 1890](/zdroj/skrdlovice_scitani_katerina_novotna_1890/)
+
+## Šimon v katastru
+
+Mezi škrdlovickými hospodáři je zaznamenán Šimon Novotný. Obdělávatelná pole a zahrady jsou u něj vedené s výměrou 11½ korce. Je pravděpodobné, že jde o Pavlova otce. Soupis nemá čísla popisná, takže jeho usedlost zatím neumíme přiřadit ke konkrétnímu domu. [Katastrální zápis](/zdroj/skrdlovice_tereziansky_katastr_1748/)
+
+## Matějkovi ve Škrdlovicích před Pavlovým sňatkem
+
+Roku 1703 je jako svědkyně zapsaná Alžběta Matějková ze Škrdlovic. Roku 1725 se ženil Jiří, syn Martina Matějky ze stejné obce. Otec Pavlovy nevěsty z roku 1747 má stejné jméno. Příbuznost mezi těmito lidmi se ještě ověřuje. [Svědkyně z roku 1703](/zdroj/skrdlovice_svedkyne_alzbeta_matejkova_1703/) · [Jiřího sňatek z roku 1725](/zdroj/svetnov_snatek_jiri_matejka_justyna_skarvadova_1725/)

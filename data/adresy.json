@@ -34,5 +34,12 @@
   ["Škrdlovice", 37, [20, 21], "skrdlovice_krest_jakub_novotny_1779", "Jakub a Dorota při narození a křtu syna Jakuba 1779."],
   ["Škrdlovice", 37, [40], "skrdlovice_umrtni_zapis_pavel_novotny_1771", "Hospodář Pavel, pravděpodobný Jakubův otec, v úmrtní matrice 1771."],
   ["Světnov", 5, [21, 20], "svetnov_snatek_jakub_novotny_dorota_hertikova_1774", "Číslo v oddací rubrice. U Dorotina původu je jinde pracovně čteno čp. 4. Souvislost se ověřuje."],
-  ["Škrdlovice", 31, [], "skrdlovice_snatek_tomas_novotny_viktorie_1778", "Číslo ve společné rubrice při svatbě Tomáše a Viktorie roku 1778. Příslušnost k ženichovi či nevěstě je otevřená."]
+  ["Škrdlovice", 31, [], "skrdlovice_snatek_tomas_novotny_viktorie_1778", "Číslo ve společné rubrice při svatbě Tomáše a Viktorie roku 1778. Příslušnost k ženichovi či nevěstě je otevřená."],
+  ["Škrdlovice", 52, [], "skrdlovice_narozeni_tomas_syn_tomase_a_viktorie_1779", "Narození Tomáše, syna chalupníka Tomáše Novotného a Viktorie (1779)"],
+  ["Škrdlovice", 37, [20, 21], "skrdlovice_krest_alzbeta_dcera_jakuba_1795", "Alžběta, dcera sedláka Jakuba a Doroty (1795)"],
+  ["Škrdlovice", 12, [10], "skrdlovice_krest_barbora_dcera_tomase_1840", "Narození Barbory, dcery podruha Tomáše a Kateřiny (1840)"],
+  ["Škrdlovice", 37, [20], "skrdlovice_krest_barbora_dcera_tomase_1840", "Dům Barbořina děda z otcovy strany, sedláka Jakuba"],
+  ["Světnov", 4, [21], "skrdlovice_krest_barbora_dcera_tomase_1840", "Pracovní čtení čísla u původu Doroty Hertíkové. V jejím sňatku je číslo 5."],
+  ["Škrdlovice", 77, [], "skrdlovice_scitani_erhard_jelinek_1880", "Erhard Jelínek, narozený 1877, ve sčítání 1880"],
+  ["Škrdlovice", 6, [2, 3], "skrdlovice_rejstrik_deti_erharda_a_marie", "Děti Erharda a Marie v rejstříku narozených (1888–1895)"]
 ]

@@ -141,7 +141,7 @@
   },
   "skrdlovice_krest_katerina_novotna_1754": {
     "orig": "[1754, Februarius.] 28 baptizatus est infans Catharina filia Pauli hon[.] c[.] Skrdl[.] Nowotny na Matiegkoweg. Lev[ans] Anna [Huczarowa?] a m[onaster]io, test[es] Veronica Beneschowskiana caupo Skrdlowitz et Josephus [Talsky?] molitor ad m[onasterium]. Bapt[izavit] P. Servulus ad S. Margaretham.",
-    "cs": "Dne 28. února 1754 byla pokřtěna Kateřina, dcera Pavla Novotného ze Škrdlovic označeného jako na Matějkově (na Matiegkoweg). Jméno matky řádek neuvádí. Kmotra Anna [Huczarowa?] je od kláštera. Svědčí škrdlovická hostinská Veronika [Benešovská?] a klášterní mlynář Josef [Talský?]. Křtil P. Servul u sv. Markéty. Matějkova usedlost zatím nemá ověřené pozdější číslo popisné."
+    "cs": "Dne 28. února 1754 byla pokřtěna Kateřina, dcera Pavla Novotného ze Škrdlovic označeného jako na Matějkově (na Matiegkoweg). Jméno matky řádek neuvádí. Kmotra Anna [Huczarowa?] je od kláštera. Svědčí škrdlovická hostinská Veronika [Benešovská?] a klášterní mlynář Josef [Talský?]. Křtil P. Servul u sv. Markéty. Matějkova usedlost zatím nemá ověřené pozdější číslo popisné. V žďárské knize 16631, sn. 49, je 25. února podobný křest Kateřiny, dcery Pavla Matějky a Kateřiny. Shoda události je otevřená."
   },
   "skrdlovice_pohreb_josef_syn_pavla_1747": {
     "orig": "[Anno 1747, Februarij.] 7. dito sepultus est infans Josephus filius Pauli Nowotny spurius. Annorum 2. 5. mensium. Skrdlowitzii.",
@@ -150,5 +150,37 @@
   "skrdlovice_krest_josef_konstancie_1744": {
     "orig": "[Anno 1744.] Die 28 Augusti baptizatus est infans Josephus ex matre Constantia superstite filia post defunctum Nicolaum Kregzij Skrdlowitzii. Lev[ans] Josephus [Rizele?] faber monaste[rij], Wenceslaus Pala caupo monasteriensis, Catharina [Buressowa?] villica in Karel. Bapt[izavit] P. Norbertus.",
     "cs": "Dne 28. srpna 1744 byl pokřtěn Josef, syn Konstancie, dcery zesnulého Mikuláše [Krejčího?] ze Škrdlovic. Otec v řádku chybí. U křtu jsou Josef [Rizele?], klášterní kovář, Václav Pála, klášterní hostinský, a Kateřina [Burešová?], správkyně či žena správce v Karlově. Křtil P. Norbert. Od tohoto křtu do Josefova pohřbu roku 1747 uplynuly 2 roky, 5 měsíců a 10 dní. Shoda věku, jména a obce podporuje přiřazení. Rodiče jsou uvedeni každý v jiném zápisu, totožnost dítěte je pravděpodobná."
+  },
+  "skrdlovice_tereziansky_katastr_1748": {
+    "orig": "Possessores nach der fassion\n[…] Simon Nowotny […]\n[…] Martin [Matiey…cžek?] […]",
+    "cs": "Ve druhém řádku stojí Simon Nowotny. Uvádí 11½ korce obdělávatelných polí a zahrad a 4½ korce dočasně neobdělávaných polí. Jméno a obec odpovídají Pavlovu otci z křtu roku 1715. Totožnost je pravděpodobná. V desátém řádku je Martin s příjmením čteným pracovně jako Matějček. Záhlaví statku uvádí vizitaci 1719, konkrétní datum těchto řádků není známé. Čísla popisná a rodinné vztahy soupis neuvádí. Úplné pracovní čtení jmen a tří sloupců výměr je ve výzkumném deníku."
+  },
+  "skrdlovice_svedkyne_alzbeta_matejkova_1703": {
+    "orig": "Elizabetha Matey-kowa ex Skrlowicz. […] Nicolao judice Skrloviensi.",
+    "cs": "Svatba Pavla a Veroniky. Mezi svědky jsou Alžběta Matějková ze Škrdlovic a Mikuláš, škrdlovický rychtář. U ženicha je uveden zesnulý Michal [Pelchánek?], u nevěsty zesnulý Bernard Žížala ze Škrdlovic. Oddával P. Matyáš. Alžbětin vztah k Martinovi zůstává otevřený."
+  },
+  "krest_terezie_martin_na_frantiskove_1704": {
+    "orig": "15 Julij. Baptisata est Theresia ex patre Martino na Frantisskowe et matre Elisabetha […].",
+    "cs": "Tereziin otec je Martin na Františkově, matka Alžběta. Kmotrou je Kateřina, hostinská z Polničky. Svědkem je Martin, klášterní hostinský ve Žďáře. U zápisu stojí P. Matyáš. Obec rodičů, číslo usedlosti ani příjmení Matějka zde nejsou doložené. Spojení s Alžbětou Matějkovou ze svatby v roce 1703 zůstává otevřené."
+  },
+  "svetnov_snatek_jiri_matejka_justyna_skarvadova_1725": {
+    "orig": "30 Janu. Matrimonio juncti s[un]t Hon. Juvenis Georgius, filius Martini Matiegka ex Skrdlowicz, et Hon. Ancilla Justina, filia Georgij Skarwada ex Swietnow. Testibus praesentibus Carolo [Hasler?] ex [Pocziczek?], Carolo Kucza ex Swietnow et Juditha [Sostkowa?] ex Swietnow. Copulavit P. Ferdinandus.",
+    "cs": "Ženich Jiří je syn Martina Matějky ze Škrdlovic. Nevěsta Justýna je dcera Jiřího Škarvady ze Světnova. Svědčili Karel [Hasler?] patrně z Počítek, Karel Kuča a Judita [Sostková?] ze Světnova. Oddával P. Ferdinand. Jméno otce a obec podporují možnost, že Jiří byl bratrem Kateřiny, Pavlovy nevěsty roku 1747. Matky snoubenců a čísla domů zápis neuvádí."
+  },
+  "skrdlovice_krest_katerina_matejkova_1754_zdar": {
+    "orig": "25 Febr[uar]ÿ Catharina f[ilia] l[egitima] Pauli Matiegka et Catharinae Skrdlowitzi[o]. Lev. Thecla filia Wenceslai Bala cauponis m[onaste]rij. Test. Franciscus Talsky molitor m[onaste]rij. Bapt. P. Servulus.",
+    "cs": "Kateřina, manželská dcera Pavla Matějky a Kateřiny ze Škrdlovic. Kmotrou je Tekla, dcera Václava Baly, klášterního hostinského. Svědčí klášterní mlynář František Tálský. Křtil P. Servulus. Dům a samostatné datum narození chybí. Vojnův Městec má podobný zápis 28. února s jiným doprovodem, takže totožnost obou křtů zůstává otevřená."
+  },
+  "skrdlovice_narozeni_tomas_syn_tomase_a_viktorie_1779": {
+    "orig": "[In Decembri, Finis Anni 1779 dole.] [Natus] 20. [Baptizatus] 21. [Baptizans] Idem. [Nomen] Thomas. [Parentes] Nowotni Thomas casarius, uxor Victoria. [Patrini] Havelka Josephus rusticus ex Skrdlovicz. Catharina uxor Jacobi [Krziz?] […]. [Religio] Cath. [Locus] Skrdlovicium. [Numerus domus] 52.",
+    "cs": "Tomáš se narodil 20. 12. 1779 a byl pokřtěn následující den. Rodiče byli chalupník Tomáš Novotný a Viktorie ze Škrdlovic čp. 52. Kmotři Josef Havelka, škrdlovický sedlák, a Kateřina, manželka Jakuba [Kříže?]. Křtitel je označen Idem, porodní bába ve čtených rubrikách uvedena není. Rodiče velmi pravděpodobně odpovídají snoubencům z roku 1778, kde je ve společné domovní rubrice čp. 31."
+  },
+  "skrdlovice_krest_jakub_syn_havla_matejky_1751": {
+    "orig": "[…] Galli Matiegka alias Nowotny […].",
+    "cs": "Otec Jakuba ze Škrdlovic je Havel Matějka zvaný Novotný. Matku zápis nejmenuje. Kmotrem je Vít [Rukani?], krejčí. Svědčí klášterní mlynář Jan [Tálský?] a škrdlovická hostinská Veronika Dvořáčková. Křtil P. Mikuláš u sv. Markéty. U Jakubova sňatku z roku 1774 je otcem Pavel, proto tento křest hledanému Jakubovi neodpovídá."
+  },
+  "skrdlovice_krest_barbora_dcera_tomase_1840": {
+    "orig": "[Částečný přepis otcovy rubriky v dnešním pravopisu] Tomáš Novotný, náboženství katolického, podruh ve Škrdlovicích čp. 12, manželský syn Jakuba Novotného, sedláka ze Škrdlovic čp. 37, a jeho manželky Doroty, rozené Hertíkové ze Světnova čp. [4?], oba poddaní panství Vojnův Městec.",
+    "cs": "Barbora, dcera podruha Tomáše Novotného a Kateřiny. U otce jsou jmenováni jeho rodiče, sedlák Jakub Novotný ze Škrdlovic čp. 37 a Dorota Hertíková ze Světnova, pracovně čtené čp. 4. Ve sňatku Doroty je číslo 5. Ztotožnění Barbořiny matky s Kateřinou Havelkovou ze sňatku 1828 čeká na ověření."
   }
 }

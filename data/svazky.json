@@ -141,5 +141,33 @@
     "svazek": "Vojnův Městec 16508, narození, oddaní a zemřelí",
     "popis": "281 snímků. Narození na sn. 2–90 a 127–223, oddaní sn. 91–107 a 223–250, zemřelí sn. 108–126 a 251–281. Narození v letech 1676–1754.",
     "url": "https://www.mza.cz/actapublica/matrika/detail/7312"
+  },
+  "mza_16631": {
+    "archiv": "Moravský zemský archiv v Brně",
+    "portal": "MZA Acta Publica",
+    "svazek": "Žďár–zámek 16631, narození, oddaní a zemřelí",
+    "popis": "Křty 1653–1770, oddaní 1698–1771, zemřelí 1696–1770. V křestním oddílu jsou zápisy seskupeny podle křestních jmen.",
+    "url": "https://www.mza.cz/actapublica/matrika/detail/7475"
+  },
+  "mza_16532": {
+    "archiv": "Moravský zemský archiv v Brně",
+    "portal": "MZA Acta Publica",
+    "svazek": "Vojnův Městec 16532, narození, Škrdlovice",
+    "popis": "Zápisy narozených ze Škrdlovic v letech 1791–1801.",
+    "url": "https://www.mza.cz/actapublica/matrika/detail/7330"
+  },
+  "mza_16534": {
+    "archiv": "Moravský zemský archiv v Brně",
+    "portal": "MZA Acta Publica",
+    "svazek": "Vojnův Městec 16534, Škrdlovice",
+    "popis": "Matrika se zápisem narození Barbory Novotné ze Škrdlovic roku 1840.",
+    "url": "https://www.mza.cz/actapublica/matrika/detail/7332"
+  },
+  "na_tk_kniha_12": {
+    "archiv": "Národní archiv",
+    "portal": "Digitální badatelna Národního archivu",
+    "svazek": "Tereziánský katastr, NAD 54, pomůcka 152, inv. č. 12, kniha 12, sign. XII",
+    "popis": "Čáslavský kraj M–Z. Katalog datuje knihu rokem 1748. Snímek 260 uvádí u statku Vojnův Městec vizitaci v roce 1719.",
+    "url": "https://digitalnibadatelna.nacr.cz/proarchiv_vade/entityDetail/d97ecb8f79414fd0bf445d924cf2c514"
   }
 }
