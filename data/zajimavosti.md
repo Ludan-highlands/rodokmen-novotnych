@@ -23,3 +23,7 @@ Mezi škrdlovickými hospodáři je zaznamenán Šimon Novotný. Obdělávateln�
 ## Matějkovi ve Škrdlovicích před Pavlovým sňatkem
 
 Roku 1703 je jako svědkyně zapsaná Alžběta Matějková ze Škrdlovic. Roku 1725 se ženil Jiří, syn Martina Matějky ze stejné obce. Otec Pavlovy nevěsty z roku 1747 má stejné jméno. Příbuznost mezi těmito lidmi se ještě ověřuje. [Svědkyně z roku 1703](/zdroj/skrdlovice_svedkyne_alzbeta_matejkova_1703/) · [Jiřího sňatek z roku 1725](/zdroj/svetnov_snatek_jiri_matejka_justyna_skarvadova_1725/)
+
+## Škrdlovice čp. 52 a opakovaní kmotři
+
+U dětí Tomáše Novotného a Viktorie Zezulové se v čp. 52 opakuje škrdlovický sedlák Josef Havelka. U čtyř křtů vystupuje také Kateřina, manželka sedláka Jakuba Kříže. Matrika uvádí Tomáše nejprve jako chalupníka, při zápisu syna Jakuba roku 1787 už jako podruha. [Sňatek 1778](/zdroj/skrdlovice_snatek_tomas_novotny_viktorie_1778/) · [Křest Josefy](/zdroj/skrdlovice_cp52_josefa_1781/) · [Jakubův zápis](/zdroj/skrdlovice_cp52_jakub_1787/)

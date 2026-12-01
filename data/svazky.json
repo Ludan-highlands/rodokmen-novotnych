@@ -169,5 +169,26 @@
     "svazek": "Tereziánský katastr, NAD 54, pomůcka 152, inv. č. 12, kniha 12, sign. XII",
     "popis": "Čáslavský kraj M–Z. Katalog datuje knihu rokem 1748. Snímek 260 uvádí u statku Vojnův Městec vizitaci v roce 1719.",
     "url": "https://digitalnibadatelna.nacr.cz/proarchiv_vade/entityDetail/d97ecb8f79414fd0bf445d924cf2c514"
+  },
+  "mza_16546": {
+    "archiv": "Moravský zemský archiv v Brně",
+    "portal": "MZA Acta Publica",
+    "svazek": "Vojnův Městec, kniha 16546",
+    "popis": "Zemřelí ve Škrdlovicích, úmrtí v čp. 52 na sn. 2 vpravo.",
+    "url": "https://www.mza.cz/actapublica/matrika/detail/7341"
+  },
+  "mza_16596": {
+    "archiv": "Moravský zemský archiv v Brně",
+    "portal": "MZA Acta Publica",
+    "svazek": "Žďár–město, kniha 16596",
+    "popis": "Křty dětí Blažeje Novotného na sn. 3 a 108.",
+    "url": "https://www.mza.cz/actapublica/matrika/detail/7431"
+  },
+  "mza_16630": {
+    "archiv": "Moravský zemský archiv v Brně",
+    "portal": "MZA Acta Publica",
+    "svazek": "Žďár–zámek, kniha 16630",
+    "popis": "Staré křty, včetně zápisů ze Škrdlovic na sn. 19 a 40 a Bernardova křtu na sn. 10.",
+    "url": "https://www.mza.cz/actapublica/matrika/detail/7474"
   }
 }

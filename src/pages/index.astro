@@ -8,20 +8,23 @@ import { byK } from '../lib/data.js';
 import { frontmatter as pribeh } from '../generated/pribeh.md';
 const lineList = Object.values(lines).sort((a, b) => a.k - b.k);
 const uvod = config.uvod ?? {};
-const branch = [1, 2, 5, 10, 20, 40, 80].map((number) => byK[number]).filter(Boolean);
+const branch = [1, 2, 5, 10, 20, 40, 80, 160].map((number) => byK[number]).filter(Boolean);
 const cards = config.zajimavosti_na_uvodu ?? [];
 ---
 <Base title="" wide>
   <h1>{config.nazev || 'Rodokmen'}</h1>
 
   <section class="note" aria-label="Kam sahá bádání">
-    <p><strong>Sledovaná větev sahá k Šimonovi Novotnému, doloženému roku 1715.</strong>
-      Jde o křest Pavla Novotného ve Škrdlovicích. Matrika jmenuje jeho rodiče Šimona Novotného a Kateřinu.
-      <a href={href.record('skrdlovice_krest_pavel_novotny_1715')}>Pavlův křest ze 4. ledna 1715</a>
-      · <a href={href.record('skrdlovice_tereziansky_katastr_1748')}>Škrdlovice v Tereziánském katastru</a>
+    <p><strong>Sledovaná větev sahá k Vítovi Novotnému, poprvé doloženému roku 1683.</strong>
+      Jeho syn Šimon byl pokřtěn 23. října 1688. Křest i Šimonovy oddavky jmenují otce Víta a Škrdlovice.
+      <a href={href.record('bernard_novotny_krest_1683')}>Vítova zmínka z roku 1683</a>
+      · <a href={href.record('skrdlovice_simon_novotny_krest_1688')}>Šimonův křest</a>
     </p>
     <p>Sňatek z roku 1774 uvádí Jakubova otce Pavla ze Škrdlovic. Spojení s Pavlem pokřtěným roku 1715 je velmi pravděpodobné.
       <a href={href.record('svetnov_snatek_jakub_novotny_dorota_hertikova_1774')}>Jakubův sňatek</a>
+    </p>
+    <p>Nejstarší zatím nalezený zápis o Novotných je z polničského okruhu z roku 1614 nebo 1615. Jejich příbuznost s Vítem zatím neznáme.
+      <a href={href.record('polnicka_tomas_syn_blazeje_krest_1614_nebo_1615')}>Křest syna Blažeje Novotného</a>
     </p>
   </section>
 

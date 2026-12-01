@@ -108,8 +108,8 @@
     "cs": "Pod 24. březnem 1771 je v matrice zemřelých zapsán Pavel Novotný, katolík a hospodář ze Škrdlovic čp. 37, ve věku 57 let, 2 měsíce a 20 dní. Pohřbíval duchovní jménem Jan, jeho příjmení v řádku chybí a připojená zkratka zůstává k dočtení. U zaopatření je odkaz týž a u hřbitova tamtéž. Matrika uvádí jedno datum. Příčina smrti, manželka ani děti nejsou v řádku uvedeny."
   },
   "skrdlovice_snatek_tomas_novotny_viktorie_1778": {
-    "orig": "[Anno 1778, In Mense Novembri.] [Dies] 15. [Copulans] Idem. [Sponsi] Honestus Adolesc. Nowotny Thomas, filius legitimus defuncti Nowotny Pauli, Rustici in Skrdlovitz, cum honesta sponsa Victoria, filia legitima [Kezula?] Francisci Casarij Skrdlovicij. [Testes] Kržiz Andreas Rusticus Skrdlovicij. Nowotný Andreas Rusticus Skrdlovicij. [Religio] Cath. [Locus] Skrdlo-vicium. [Numerus domus] 31. [Pravopis a zkratky částečně normalizovány.]",
-    "cs": "Dne 15. listopadu 1778 se ženil Tomáš Novotný, manželský syn zesnulého Pavla Novotného, sedláka ve Škrdlovicích, s Viktorií, manželskou dcerou škrdlovického chalupníka Františka. Příjmení nevěstina otce čtu pracovně Kezula. Svědčili Ondřej Kříž a Ondřej Novotný, oba sedláci ze Škrdlovic. Zapsáno katolické vyznání, Škrdlovice a dům číslo 31. U oddávajícího je odkaz na předchozího duchovního, pracovně administrátora Gerarda Conrada."
+    "orig": "[Anno 1778, In Mense Novembri.] [Dies] 15. [Copulans] Idem. [Sponsi] Honestus Adolesc. Nowotny Thomas, filius legitimus defuncti Nowotny Pauli, Rustici in Skrdlovitz, cum honesta sponsa Victoria, filia legitima [Zezula] Francisci Casarij Skrdlovicij. [Testes] Kržiz Andreas Rusticus Skrdlovicij. Nowotný Andreas Rusticus Skrdlovicij. [Religio] Cath. [Locus] Skrdlo-vicium. [Numerus domus] 31. [Pravopis a zkratky částečně normalizovány.]",
+    "cs": "Dne 15. listopadu 1778 se ženil Tomáš Novotný, manželský syn zesnulého Pavla Novotného, sedláka ve Škrdlovicích, s Viktorií, manželskou dcerou škrdlovického chalupníka Františka. Otec nevěsty je František Zezula. Opravené čtení podporuje zápis příjmení matky jako „Sesulowa“ při křtu syna Jakuba v roce 1787. Svědčili Ondřej Kříž a Ondřej Novotný, oba sedláci ze Škrdlovic. Zapsáno katolické vyznání, Škrdlovice a dům číslo 31. U oddávajícího je odkaz na předchozího duchovního, pracovně administrátora Gerarda Conrada."
   },
   "skrdlovice_krest_pavel_novotny_1715": {
     "orig": "Anno 1715. 4. Januarij Baptizatus est Paulus natus ex Patre Simeonis Nowotny et Catharina conjugibus Schrlowitzen[sibus?]. Levans fuit Mathias [Slaby?] faber serarius Monasterij. Testes Simeon [Koleg?] molitoris filius ex monasterio, Anna [Bukowa?] uxor fabri Monasterij Zarensis. Bapt. P. Edmundus.",
@@ -182,5 +182,157 @@
   "skrdlovice_krest_barbora_dcera_tomase_1840": {
     "orig": "[Částečný přepis otcovy rubriky v dnešním pravopisu] Tomáš Novotný, náboženství katolického, podruh ve Škrdlovicích čp. 12, manželský syn Jakuba Novotného, sedláka ze Škrdlovic čp. 37, a jeho manželky Doroty, rozené Hertíkové ze Světnova čp. [4?], oba poddaní panství Vojnův Městec.",
     "cs": "Barbora, dcera podruha Tomáše Novotného a Kateřiny. U otce jsou jmenováni jeho rodiče, sedlák Jakub Novotný ze Škrdlovic čp. 37 a Dorota Hertíková ze Světnova, pracovně čtené čp. 4. Ve sňatku Doroty je číslo 5. Ztotožnění Barbořiny matky s Kateřinou Havelkovou ze sňatku 1828 čeká na ověření."
+  },
+  "bernard_novotny_krest_1683": {
+    "orig": "",
+    "cs": "Rodiče Vít Novotný a Anna, obec rodičů neuvedena. Kmotrem je Jan, mlynář z Polničky. Svědčí Kateřina, klášterní hospodyně či šafářka. Křtil P. Robert. Souběžný zápis je v Žďáře–zámku 16631, sn. 26 vlevo, str. 50. Pohřeb roku 1687 velmi pravděpodobně patří témuž chlapci."
+  },
+  "skrdlovice_bernard_pohreb_1687": {
+    "orig": "Octob[ris] 9. sepult[us] Bernardus P[a]tre Vito Nowotny ex Sxrlowicz.",
+    "cs": "Pohřben Bernard, syn Víta Novotného ze Škrdlovic. Věk, matka a pohřebiště v řádku chybějí. Velmi pravděpodobně jde o Bernarda pokřtěného roku 1683. Zápis silně svědčí proti dřívějšímu spojení tohoto chlapce s dospělým Bernardem na Šímově."
+  },
+  "skrdlovice_simon_novotny_krest_1688": {
+    "orig": "23 D[i]to baptisat[us] Simon p[at]re Vito Nowotny, m[at]re Anna ex S[k]rlowiz, levante Francisco [Wabek?], testes Vito [Rychliczek?] et Mariana Raddowa Miestecz.",
+    "cs": "Šimon, syn Víta Novotného a Anny ze Škrdlovic. Kmotrem je František [Vábek?], mezi svědky Vít [Rychlíček?] a Mariana Radová s údajem o Městci. Zápis datuje křest. Otce a obec potvrzuje Šimonův sňatek roku 1710."
+  },
+  "skrdlovice_barbora_alzbeta_krest_1699": {
+    "orig": "",
+    "cs": "Manželská dcera Víta Novotného a Anny ze Škrdlovic. Kmotra Kateřina [Kropáčová?] je uvedená jako manželka správce klášterní sýpky. Datum přebírá z předchozího řádku."
+  },
+  "skrdlovice_alzbeta_pohreb_1700": {
+    "orig": "9bris 1. Sepulta Elizabeth unius anni infans, filia Viti Nowotny ex S[c]rlowiz.",
+    "cs": "Pohřbena roční Alžběta, dcera Víta Novotného ze Škrdlovic. Velmi pravděpodobně jde o Barboru Alžbětu pokřtěnou 11. 11. 1699."
+  },
+  "skrdlovice_vit_novotny_pohreb_1701": {
+    "orig": "Septem. 7. Sepultus est Vitus Nowotny incola Skrlovicensis.",
+    "cs": "Pohřben Vít Novotný, obyvatel Škrdlovic. Věk a den úmrtí chybějí. Sňatek Anny v listopadu 1701 a sňatek Šimona roku 1710 podporují ztotožnění se Šimonovým otcem."
+  },
+  "skrdlovice_anna_vdova_a_jiri_chyba_1701": {
+    "orig": "Die 1 Novembris copulatus est Georgius filius defuncti Bartholomaei Chyba cum Anna vidua post defunctum Vitum Nowotny ex Skerlowitz. Teste Nicolao Valentin ex Sklenny et Magdalena [Hawelkowa?] ex Skerlowitz. Confirmante P. Paulo […].",
+    "cs": "Jiří, syn zesnulého Bartoloměje Chyby, si bere Annu, vdovu po Vítovi Novotném ze Škrdlovic. Svědčí Mikuláš Valentin ze Skleného a Magdalena [Havelková?] ze Škrdlovic. Oddávající P. Pavel."
+  },
+  "skrdlovice_anna_vdova_po_vitovi_pohreb_1737": {
+    "orig": "6 Maij sepulta e[st] Anna vidua post † Vitum Nowotny ex pago Skrdlowicz aetatis suae ad 90 annos OO. SS. provisa.",
+    "cs": "Pohřbena Anna ze Škrdlovic, zapsaná jako vdova po Vítovi Novotném, přibližně devadesátiletá a zaopatřená svátostmi. Totožnost s Annou, která se roku 1701 znovu provdala, zůstává otevřená."
+  },
+  "simon_novotny_katerina_mrkvickova_snatek_1710": {
+    "orig": "Eodem anno 12 octobris legitime matrimonio juncti s[un]t Simon filius † Viti Nowotny ex Skr[dl]owicz cum Catharina filia Martini Mrkwiczka ex Strzanow. Testes fuere Nicolaus [Kratochwÿlo?] ex Skrdlowicz, Lucas […] ex [Radostion?], Mariana [Fuxowa?] ex Strzanow et alij. Copulavit R. P. Mathias Sup[erior?].",
+    "cs": "Šimon ze Škrdlovic, syn zesnulého Víta Novotného, si bere Kateřinu, dceru Martina Mrkvičky ze Stržanova. Svědci Mikuláš [Kratochvíl?] ze Škrdlovic, Lukáš s nedočteným příjmením zřejmě z Radostína a Mariana [Fuxová?] ze Stržanova. Oddával P. Matyáš."
+  },
+  "skrdlovice_vit_simonuv_syn_krest_1712": {
+    "orig": "Die 12 Maij baptizat[us] e[st] infans no[mine] Vitus ex parentib[us] Skrlowicensib[us], patre Simone Nowotny, matre Catharina. Levans Georgius [Wesseley?] [povolání nejisté] M[o]n[aste]rij. Test[es] Mathias Slabey faber ferrarius, Anna [příjmení a označení nejisté] M[o]n[aste]rij. B[aptizavit] P. Guil[lielmus].",
+    "cs": "Rodiče Šimon Novotný a Kateřina ze Škrdlovic. Kmotrem Jiří [Veselý?], mezi svědky klášterní kovář Matěj Slabý a Anna s nejasným příjmením. Křtil P. Vilém. Matěj Slabý se objevuje i u Pavlova křtu roku 1715."
+  },
+  "skrdlovice_vit_simonuv_syn_pohreb_1717": {
+    "orig": "",
+    "cs": "Pohřben Vít, syn Šimona Novotného ze Škrdlovic, podle matriky šestiletý. Shoda jména otce i obce velmi dobře odpovídá Vítovi pokřtěnému v květnu 1712, kterému by bylo pět let a tři měsíce."
+  },
+  "skrdlovice_anna_simonova_krest_1717": {
+    "orig": "14 Junij Baptizata est Anna. Nata ex Simone Nowotni et Catharina conjugib[us] S[c]rlowicensibus. Levans fuit Justina Halowa cauponissa Miestecensis. Testis Gregorius Tichi cantor Miestec[ensis]. Bapt[izavit] P. Ladis[laus].",
+    "cs": "Rodiče Šimon Novotný a Kateřina ze Škrdlovic. Kmotrou je městecká hostinská Justýna Halová, svědkem městecký kantor Řehoř Tichý. Křtil P. Ladislav."
+  },
+  "skrdlovice_anna_novotna_a_jiri_ambroz_1733": {
+    "orig": "",
+    "cs": "Anna, dcera Šimona Novotného ze Škrdlovic, se provdala za Jiřího Ambrože. Čtení Ambrož podporuje křest dcery Anny v téže obci roku 1740. Nevěsta velmi pravděpodobně odpovídá Anně pokřtěné roku 1717."
+  },
+  "skrdlovice_anna_ambrozova_krest_1740": {
+    "orig": "14 [Septembris]. Baptizata e[st] filia Anna Georgij Ambroz ex Skrdlowicz et Annae honestor[um] conjug[um]. Lev[ans] Veronica [Dworzaczkowa?] ex Skrdlowicz. Test[es] Joannes Dudek […] et Anna [příjmení nejisté]. Bapt[izavit] P. Christophorus […].",
+    "cs": "Anna je dcera Jiřího Ambrože a Anny ze Škrdlovic. Kmotra Veronika [Dvořáčková?], mezi svědky Jan Dudek a Anna s nedočteným příjmením. Křtil P. Kryštof. Příjmení otce pomáhá dočíst oddavky z roku 1733."
+  },
+  "skrdlovice_dorota_simonova_krest_1720": {
+    "orig": "19 Januarij Baptizata est Dorothea nata ex Simeone Nowotni et Catharina conjugib[us] S[c]rlowitzensib[us]. Levans fuit Sophia [Stichowa?]. Testes Dorothea [Dworzacziana?] et Mathias Slabey, oes [omnes] ex M[o]n[aste]rio.",
+    "cs": "Rodiče Šimon Novotný a Kateřina ze Škrdlovic. Kmotra Žofie [Stichová?], svědci Dorota [Dvořáková?] a Matěj Slabý, z klášterního okruhu. Křtitel je zakrytý."
+  },
+  "skrdlovice_jakub_simonuv_syn_krest_1722": {
+    "orig": "18 Julij Baptizatus est infans nomine Jacobus, natus ex Simeone Nowotny Catharina conjugibus S[c]rlowiciensibus. Levans fuit Adalbertus Slaby. Gregorius [Hostal?], Terezia [Dworzackowa?] testes omnes monasterienses. Bapt[izavit] Edmundus.",
+    "cs": "Rodiče Šimon Novotný a Kateřina ze Škrdlovic. Kmotrem Vojtěch Slabý, svědky Řehoř [Hostal?] a Terezie [Dvořáčková?], všichni od kláštera. Křtil Edmund. Otcovo jméno odlišuje tohoto Jakuba od ženicha roku 1774, jehož otec se jmenoval Pavel."
+  },
+  "skrdlovice_ondrej_simonuv_syn_krest_1729": {
+    "orig": "",
+    "cs": "Rodiče Šimon Novotný a Kateřina ze Škrdlovic. Měsíc psaný 9bris, den z větší části zakrytý vazbou. Kmotrem Václav [Kropáček?], svědci Matěj Vábek a Kateřina Vábková s údajem o Městci. Křtitel pracovně P. Abundus."
+  },
+  "skrdlovice_tomas_pavluv_syn_narozeni_1756": {
+    "orig": "[Datum] 17 [Decembris]. [Dítě] Tomaš, nar a křtěno. [Rodiče] Pawel Nowotny a Kateřina Manž[elka]. [Stav] Počt[ivý]. [Místo] Škrdlovice.",
+    "cs": "Tomáš se narodil a byl pokřtěn téhož dne. Manželský syn Pavla Novotného a Kateřiny ze Škrdlovic. Kmotrem Tomáš [Viktor?], snad šafář. Svědci Tomáš [Dvořáček?] a Viktorie [Tomková?], s údajem o Škrdlovicích. Křtil P. Servul u sv. Markéty v klášteře. Rodné příjmení matky, čp. ani porodní bába zapsány nejsou. Sňatek 1747 podporuje přiřazení matky ke Kateřině Matějkové."
+  },
+  "skrdlovice_cp52_josefa_1781": {
+    "orig": "[Datum] eodem die [19 Martii]. [Dům] 52.",
+    "cs": "Dítě Tomáše Novotného a Viktorie ze Škrdlovic čp. 52. Narozena a pokřtěna téhož dne. Otec chalupník. Kmotra Kateřina, manželka sedláka Jakuba Kříže, svědek sedlák Josef Havelka. Křtil administrátor Vavřinec Anderle u sv. Markéty."
+  },
+  "skrdlovice_cp52_josef_1782": {
+    "orig": "",
+    "cs": "Dítě Tomáše Novotného a Viktorie ze Škrdlovic čp. 52. Narozen a pokřtěn téhož dne. Otec chalupník. Kmotrem škrdlovický sedlák Josef Havelka, svědkyní Kateřina, manželka sedláka Jakuba Kříže. Křtil vikář Josef [Prokop?]."
+  },
+  "skrdlovice_cp52_jan_nepomuk_1784": {
+    "orig": "",
+    "cs": "Dítě Tomáše Novotného a Viktorie ze Škrdlovic čp. 52. Samostatný den křtu nerozlišen. Otec chalupník. Kmotrem škrdlovický sedlák Josef Havelka, svědkyní Kateřina, manželka sedláka Jakuba Kříže. U křtitele je „Idem“."
+  },
+  "skrdlovice_cp52_jakub_1787": {
+    "orig": "[Dům] 52. [Rodiče] Tomáš Novotný, podruh, a Viktorie Sesulowa.",
+    "cs": "Dítě Tomáše Novotného a Viktorie ze Škrdlovic čp. 52. Samostatný den křtu nerozlišen. Otec podruh, matka s příjmením Zezulová. Kmotrem opět škrdlovický sedlák Josef Havelka. Další zapsané osoby Josefka [příjmení nejisté] a kněz Antonín [příjmení nejisté]."
+  },
+  "skrdlovice_cp52_tomas_umrti_1791": {
+    "orig": "[Záhlaví] Mrtwÿ ze wsy Skrdlowicz. [Datum] Majo 31. [Dům] 52. [Jméno a stav] Tomaš Nowotný, podruh. [Věk] 32.",
+    "cs": "Tomáš Novotný, podruh z čp. 52, katolík, 32 let. Příčinu čteme pracovně jako souchotiny. Originál uvádí květen, v rejstříku měsíc vypadá jako březen. Dům a postavení odpovídají otci dětí Tomáše a Viktorie. Pokud jde o Tomáše narozeného 1756, bylo by mu 34 let a pět měsíců. Samostatný den pohřbu není uveden."
+  },
+  "skrdlovice_cp60_tomas_umrti_1809": {
+    "orig": "",
+    "cs": "Úmrtí 1. března a pohřeb 3. března. Tomáš z čp. 60 byl desetiletý syn Matěje Novotného a Josefky. Úmrtní rejstřík 16552, sn. 121 vpravo, má dvě velmi podobné položky z roku 1809 odkazující na stranu 182. V původním zápisu je doložen tento jmenovec."
+  },
+  "skrdlovice_zuzana_novotna_krest_1654": {
+    "orig": "Baptizata e[st] Susanna 30 Maij nata patre Simone Nowotni ex Skr[dl]owicz, m[at]re Anna. Patrinus Paulus Cocus ex Strzanow. Patrina Anna […] ex Strzanow.",
+    "cs": "Rodiče Šimon Novotný a Anna ze Škrdlovic. Kmotři Pavel, kuchař ze Stržanova, a Anna ze Stržanova s nejasným příjmením. Spojení této domácnosti s Vítem Novotným zatím není doloženo."
+  },
+  "skrdlovice_jiri_novotny_krest_1668": {
+    "orig": "",
+    "cs": "Rodiče Šimon Novotný a Anna ze Škrdlovic. Souběžný zápis 16631, sn. 80, uvádí kmotra Adama, vojáka, a Žofii, manželku klášterního hejtmana. Velmi pravděpodobně jde o bratra Zuzany pokřtěné roku 1654."
+  },
+  "polnicka_tomas_syn_blazeje_krest_1614_nebo_1615": {
+    "orig": "Thomass. P[ate]r Blazieg Nowotny. M[ate]r Anna. Suscep[tores] Bartoss [Smyczpatru?], Syme[c]k Hruby, Dorota Bohatyho, wssyczkni z Polniczky.",
+    "cs": "Rodiče Blažej Novotný a Anna. Kmotři Bartoš [Smyčpatr?], Šimek Hrubý a Dorota Bohatého, s dovětkem „všichni z Polničky“. Rejstřík 16620a, sn. 36, uvádí den 11/12 a připouští oba roky. Spojení s Vítem Novotným ze Škrdlovic zatím chybí."
+  },
+  "ondrej_syn_blazeje_novotneho_krest_1617": {
+    "orig": "22 Novembris Andreas, P[ater] Blazey Nowotny. M[ater] Anna.",
+    "cs": "Rok 1617 vychází z rejstříku 16620a, sn. 36. Polnička v řádku výše patří předchozímu dítěti. Ondřejovu vazbu na Polničku podporují shodná jména rodičů u Tomášova křtu a společný zápis v rejstříku."
+  },
+  "skrdlovice_jakub_komar_krest_1744": {
+    "orig": "Die 26 Julij bapt[izatus] est infans Jacobus ex parente Isidoro Komarz, Margaretha hon[estis] conj[ugibus] Skrdlovizio. Lev[ans] Josephus [Hraz?] faber M[onaste]rij, Wenceslaus Pala caupo M[onaste]rij, Anna [Segstalkowa?] Skrdlowizio. Bapt[izavit] R.P. Blasius.",
+    "cs": "Rodiče Izidor Komár a Markéta ze Škrdlovic. Kmotrem Josef [Hraz?], u jména je řemeslnické označení. Dále Václav Pála, klášterní hostinský, a Anna [Šejstálková?]. Křtil P. Blažej."
+  },
+  "skrdlovice_jakub_komar_pohreb_1747": {
+    "orig": "5. Februarij sepultus e[st] Jacobus filius [Skrdl.] Isidori Komarz, annor[um] 2 et 6 mensium.",
+    "cs": "Pohřben Jakub, syn Izidora Komára, ve věku dva roky a šest měsíců. Velmi pravděpodobně jde o Jakuba pokřtěného roku 1744. Pod ním následuje jiný pohřeb, Josefa, nemanželského syna Pavla Novotného."
+  },
+  "skrdlovice_simon_jakubuv_syn_krest_1749": {
+    "orig": "[October 1749.] 24. dito baptiz[atus] e[st] infans Simon filius Jacobi Nowotny et Catharinae hon[estorum] con[jugum] Skrdlowizio. Lev[ans] Wenceslaus Tomek caupo Miestezio. Test[es] Joannes [Purgrecht?] e[x] mola [Dynek?] et Veronica Dworza[c]zkowa Skrdlowizio. Bapt[izavit] P. Christophorus.",
+    "cs": "Šimon je syn Jakuba Novotného a Kateřiny ze Škrdlovic. Kmotrem městecký hostinský Václav Tomek. Svědčí Jan [Purkrábek?] ze mlýna [Dýnek?] a Veronika [Dvořáčková?]. Křtil P. Kryštof."
+  },
+  "skrdlovice_simon_jakubuv_syn_umrti_1750": {
+    "orig": "[December 1750.] 17. dito mortuus e[st] filius Simeon Jacobi Nowotny et Cathar[inae] hon[estorum] con[jugum] Skrdlowiz, an[ni] 1 et 3 mens[ium].",
+    "cs": "Zemřel Šimon, syn Jakuba Novotného a Kateřiny ze Škrdlovic, podle matriky ve věku jeden rok a tři měsíce. Křest 24. října 1749 odpovídá jménem dítěte, rodiči i obcí."
+  },
+  "skrdlovice_anna_jakubova_dcera_pohreb_1751": {
+    "orig": "[Junij 1751.] [30] dito sepultus e[st] infans Anna filia Jacobi Nowotni et Catharinae hon[estorum] con[jugum] Skrdlowiz, annor[um] 3.",
+    "cs": "Pohřbena Anna, tříletá dcera Jakuba Novotného a Kateřiny ze Škrdlovic. Červen je zřejmý, den čteme pracovně 30. Pravděpodobně jde o Annu Terezii z křtu roku 1747."
+  },
+  "skrdlovice_katerina_vitova_dcera_krest_1692": {
+    "orig": "",
+    "cs": "Rodiče Vít Novotný a Anna ze Škrdlovic. Kmotra Kateřina [Vojtíšková?]. Svědci Magdalena [Špilková?] a Václav [Kolář?], na konci je společný údaj o Krucemburku."
+  },
+  "skrdlovice_zuzana_novotna_a_matej_snatek_1686": {
+    "orig": "",
+    "cs": "Zuzana je dcerou zesnulého Novotného. U ženicha Matěje je příjmí nejasné. Svědci Prokop Káňa a Uršula s údajem o Polničce. Spojení se Zuzanou pokřtěnou roku 1654 a s křty dětí Matěje a Zuzany z let 1689–1695 zůstává pracovní."
+  },
+  "skrdlovice_katerina_matejova_dcera_krest_1689": {
+    "orig": "",
+    "cs": "Rodiče Matěj Novotný a Zuzana ze Škrdlovic. Kmotrovský okruh částečně odpovídá Šimonovu křtu roku 1688. V příštích letech jsou při dalších křtech Matěj a Zuzana vedeni pod příjmím Vrba."
+  },
+  "skrdlovice_havel_mateje_vrby_krest_1691": {
+    "orig": "",
+    "cs": "Rodiče Matěj Vrba a Zuzana ze Škrdlovic. U dítěte je nejasný přípis „Martin?“. Stejná obec, jména rodičů a svědecký okruh podporují spojení s předchozím křtem zapsaným pod příjmím Novotný."
+  },
+  "skrdlovice_frantisek_ondrejuv_syn_krest_1753": {
+    "orig": "7. Octob[ris] bapt[izatus] e[st] infans Franciscus filius Andreae Nowotny et Marinae hon[estorum] con[jugum] Skrdlowizio. Lev[ans] Mathias [Schimak?] [označení nejisté] M[onaste]rij. Test[es] Joseph[us] Beneschowsky et Catharina [Palowa?] caup[onissa] M[onaste]rij. P. Servulus ad S. Margaretham.",
+    "cs": "Rodiče Ondřej Novotný a Marina ze Škrdlovic. Kmotrem Matěj [Šimák?]. Svědci Josef Benešovský a Kateřina [Pálová?], klášterní hostinská. Křtil P. Servul u sv. Markéty. Stejnojmenný Ondřej svědčil při Pavlově svatbě 1747. Ztotožnění zůstává otevřené."
   }
 }
