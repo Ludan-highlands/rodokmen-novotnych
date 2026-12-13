@@ -160,7 +160,7 @@
     "archiv": "Moravský zemský archiv v Brně",
     "portal": "MZA Acta Publica",
     "svazek": "Vojnův Městec 16534, Škrdlovice",
-    "popis": "Matrika se zápisem narození Barbory Novotné ze Škrdlovic roku 1840.",
+    "popis": "Matrika narozených ve Škrdlovicích. Zápisy Novotných z čp. 12 a Vytlačilových z čp. 37.",
     "url": "https://www.mza.cz/actapublica/matrika/detail/7332"
   },
   "na_tk_kniha_12": {
@@ -190,5 +190,12 @@
     "svazek": "Žďár–zámek, kniha 16630",
     "popis": "Staré křty, včetně zápisů ze Škrdlovic na sn. 19 a 40 a Bernardova křtu na sn. 10.",
     "url": "https://www.mza.cz/actapublica/matrika/detail/7474"
+  },
+  "mza_16643": {
+    "archiv": "Moravský zemský archiv v Brně",
+    "portal": "MZA Acta Publica",
+    "svazek": "Žďár–zámek 16643, Cikháj",
+    "popis": "Matrika oddaných, sňatek Jana Vytlačila a Josefy Benešové.",
+    "url": "https://www.mza.cz/actapublica/matrika/detail/7486"
   }
 }

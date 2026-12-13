@@ -23,18 +23,19 @@ P = {
     4: dict(n="otec neuveden", st="unk"),
     5: dict(n="Kateřina Novotná", y="", st="prob",
             f=["Erhardův křest 1856 i jeho sňatek 1879 jmenují Kateřininy rodiče Tomáše Novotného a Rozálii Škarohlídovou.",
-               "Zápis 9. 7. 1822 ve Škrdlovicích čp. 37 uvádí dceru stejných rodičů. Je silným kandidátem na její vlastní zápis. Narození a křest zatím datově nerozlišeny.",
+               "U Kateřiny z čp. 37, dcery stejných rodičů, stojí datum 9. 7. 1822. Narození a křest nelze časově rozlišit. Později někdo pod jméno připsal † 18 1/12 94. Den a měsíc jsou vepsané do letopočtu.",
                "Sčítání 1880 uvádí rok 1822, stav svobodná a obživu výměnkářka. Sčítání 1890 uvádí 20. 11. 1829, stav vdova, obživu výměnkářka, trvalou přítomnost a že uměla jen číst. Oba záznamy ji uvádějí v čp. 6.",
                "Velmi pravděpodobný úmrtní zápis v čp. 6. Úmrtí 1. 12. 1894, pohřeb 3. 12., stav svobodná, příčina sešlost věkem. Rodiče Tomáš Novotný a Rozálie Škarohlídová."],
             r=["velka_losenice_krest_erhard_novotny_1856", "skrdlovice_snatek_erhard_marie_1879", "skrdlovice_krest_josef_novotny_1880", "skrdlovice_krest_katerina_novotna_1822", "skrdlovice_index_katerina_novotna_1822", "skrdlovice_scitani_katerina_novotna_1880", "skrdlovice_scitani_katerina_novotna_1890", "skrdlovice_umrti_katerina_novotna_1894"],
-            note="Totožnost Kateřiny narozené či pokřtěné roku 1822 zůstává otevřená. Zapsaný věk při úmrtí činí 66 let, 4 měsíce a 27 dní. Odpovídal by přibližně roku 1828, což je další odlišný údaj."),
+            note="Erhardova matka je velmi pravděpodobně Kateřinou z čp. 37. Shodují se rodiče, otcův dům a den úmrtí 1. 12. 1894. Přípis mohl vzniknout podle úmrtní matriky. V ní stojí 66 let, 4 měsíce a 27 dní, zatímco od 9. 7. 1822 uplynulo 72 let, 4 měsíce a 22 dní. Nesouhlasí ani datum ze sčítání 1890."),
     10: dict(n="Tomáš Novotný", y="asi 1787", st="doc",
              f=["Dne 30. 1. 1809 si v Polničce vzal Rozálii Škarohlídovou. Matrika uvádí věk ženicha 22 let a jeho otce Jakuba Novotného, sedláka.",
                 "Velmi silně odpovídající zápis z 28. 3. 1787 ve Škrdlovicích čp. 37 uvádí rodiče Jakuba Novotného a Dorotu Hertíkovou. Datum narození a křtu zatím nebylo rozlišeno.",
-                "Dne 2. 7. 1828 se ve Škrdlovicích u čp. 37 ženil vdovec Tomáš Novotný, podruh, syn Jakuba a Doroty, s Kateřinou Havelkovou. Její rodiče jsou v pracovním čtení zesnulý Vojtěch Havelka a Mariana [Benedová?].",
-                "S Rozálií je doložen u Kateřiny 1822 v čp. 37 a u Františky 1825 v čp. 35. V Erhardově křtu 1856 je uveden jako podruh ze Škrdlovic čp. 12."],
-             r=["polnicka_snatek_tomas_novotny_rozalie_skarohlidova_1809", "polnicka_index_snatek_tomas_novotny_1809", "skrdlovice_krest_tomas_novotny_1787", "skrdlovice_index_tomas_novotny_1787", "skrdlovice_snatek_tomas_novotny_katerina_1828", "skrdlovice_index_snatek_tomas_katerina_1828", "skrdlovice_krest_katerina_novotna_1822", "skrdlovice_krest_frantiska_novotna_1825", "skrdlovice_umrti_frantiska_novotna_1828", "skrdlovice_krest_barbora_dcera_tomase_1840", "velka_losenice_krest_erhard_novotny_1856", "skrdlovice_krest_josef_novotny_1880"],
-             note="Ztotožnění Tomáše z roku 1787 s ženichem z roku 1809 je velmi pravděpodobné. Podle kandidátního zápisu by mu při svatbě bylo 21 let, 10 měsíců a 2 dny. Při druhé svatbě by mu podle téhož zápisu bylo 41 let a 3 měsíce. Věk v oddacím zápisu čteme pracovně jako 40 let. Úplné ztotožnění nevěsty Kateřiny s matkou Barbory z roku 1840 zůstává otevřené."),
+                "U oddavek 2. 7. 1828 stojí ve společné rubrice čp. 37. Ženich Tomáš Novotný, vdovec a podruh, je synem Jakuba a Doroty. Otcovo jméno u nevěsty Kateřiny Havelkové čteme s výhradou jako Josef. Podporují to zápisy dětí z čp. 12.",
+                "U Tomáše a Rozálie stojí u dcery Kateřiny roku 1822 čp. 37, u Františky roku 1825 čp. 35. Erhardův křest roku 1856 jmenuje Tomáše jako podruha z čp. 12.",
+                "V čp. 12 je podruh Tomáš s Kateřinou zapsán u Václava (1829), Františky (1831) a Rozálie (1833). U Rozálie je Tomáš výslovně synem zemřelého sedláka Jakuba a Doroty."],
+             r=["polnicka_snatek_tomas_novotny_rozalie_skarohlidova_1809", "polnicka_index_snatek_tomas_novotny_1809", "skrdlovice_krest_tomas_novotny_1787", "skrdlovice_index_tomas_novotny_1787", "skrdlovice_snatek_tomas_novotny_katerina_1828", "skrdlovice_index_snatek_tomas_katerina_1828", "skrdlovice_krest_katerina_novotna_1822", "skrdlovice_krest_frantiska_novotna_1825", "skrdlovice_umrti_frantiska_novotna_1828", "skrdlovice_krest_vaclav_novotny_1829", "skrdlovice_krest_frantiska_novotna_1831", "skrdlovice_rozalie_novotna_1833", "skrdlovice_krest_barbora_dcera_tomase_1840", "velka_losenice_krest_erhard_novotny_1856", "skrdlovice_krest_josef_novotny_1880"],
+             note="Ztotožnění Tomáše z roku 1787 s ženichem z roku 1809 je velmi pravděpodobné. Podle kandidátního zápisu by mu při svatbě bylo 21 let, 10 měsíců a 2 dny. Při druhé svatbě by mu podle téhož zápisu bylo 41 let a 3 měsíce. Věk v oddacím zápisu čteme pracovně jako 40 let. U Barbory z roku 1840 jsou rodiči jejího otce Tomáše Jakub a Dorota. Shodu tohoto Tomáše s otcem Erhardovy matky Kateřiny ještě ověřujeme."),
     11: dict(n="Rozálie Škarohlídová", y="asi 1789", st="doc",
              f=["Dne 30. 1. 1809 si v Polničce vzala Tomáše Novotného. Matrika uvádí věk 20 let a otce Josefa Škarohlída z Polničky čp. 76.",
                 "Křest Františky roku 1825 uvádí její rodiče Josefa Škarohlída, chalupníka z Polničky, a Kateřinu s pracovním čtením příjmení [Rudlová?].",
@@ -47,7 +48,7 @@ P = {
                 "Jakub a Dorota jsou doloženi ve Škrdlovicích čp. 37 při křtech Josefa 1776, Josefy 1777, Jakuba 1779, Tomáše 1787 a Alžběty 1795.",
                 "Možný vlastní úmrtní zápis ze Škrdlovic čp. 37 uvádí úmrtí 24. 10. 1823 a pohřeb 26. 10. 1823. Věk pracovně 85 let."],
              r=["polnicka_snatek_tomas_novotny_rozalie_skarohlidova_1809", "svetnov_snatek_jakub_novotny_dorota_hertikova_1774", "skrdlovice_krest_josef_novotny_1776", "skrdlovice_krest_josefa_novotna_1777", "skrdlovice_krest_jakub_novotny_1779", "skrdlovice_krest_alzbeta_dcera_jakuba_1795", "skrdlovice_krest_tomas_novotny_1787", "skrdlovice_snatek_tomas_novotny_katerina_1828", "skrdlovice_umrti_jakub_novotny_1823"],
-             note="Jakubův vlastní křest a jméno jeho matky zůstávají otevřené. Svatba 1774 jmenuje otce Pavla, jeho spojení s Pavlem pokřtěným v roce 1715 je velmi pravděpodobné. Přiřazení úmrtí z roku 1823 vychází ze shody jména, domu a postavení."),
+             note="Jakubův vlastní křest a jméno jeho matky zůstávají otevřené. Svatba 1774 jmenuje otce Pavla, jeho spojení s Pavlem pokřtěným v roce 1715 je velmi pravděpodobné. Zápis o úmrtí sedláka Jakuba v čp. 37 nejmenuje manželku ani děti. Shodují se jméno, dům a postavení. Jakuba a Dorotu máme doložené jako rodiče Barbořina otce Tomáše. Přímá návaznost na Erhardovu matku Kateřinu zůstává otevřená."),
     21: dict(n="Dorota Hertíková", y="", st="prob",
              f=["Ve Světnově si 20. 11. 1774 vzala Jakuba Novotného ze Škrdlovic. Oddací zápis jmenuje jejího zesnulého otce Matěje Hertíka a uvádí, že nevěsta přešla do Škrdlovic.",
                 "Jako matka je zapsána v čp. 37 při křtech Josefa 1776, Josefy 1777, Jakuba 1779, Tomáše 1787 a Alžběty 1795. Tomášův sňatek 1828 ji také uvádí jako matku."],
@@ -91,7 +92,7 @@ P = {
 }
 
 LINES = {
-    10: ("Novotní ze Škrdlovic", "Přes Tomáše, Jakuba a Pavla k Šimonovi pokřtěnému roku 1688 a jeho otci Vítovi, poprvé uvedenému roku 1683. Starší generace závisí na ztotožnění Pavla, Jakubova otce."),
+    10: ("Novotní ze Škrdlovic", "Přes Tomáše, Jakuba a Pavla k Šimonovi pokřtěnému roku 1688 a jeho otci Vítovi, poprvé uvedenému roku 1683. U Tomáše i u Jakubova otce Pavla ještě ověřujeme, zda jde o stejné osoby v různých zápisech."),
     11: ("Škarohlídovi z Polničky", "Rozálie, manželka Tomáše Novotného, dcera Josefa Škarohlída z Polničky."),
 }
 SIDE = [
@@ -113,6 +114,8 @@ SIDE = [
     dict(k=5, n="Františka Novotná (1825)", t="Dcera Tomáše a Rozálie z čp. 35. Úmrtní zápis stejnojmenné Františky z čp. 12 v roce 1828 uvádí stejného otce a přibližně odpovídající věk. Matku nejmenuje.", r=["skrdlovice_krest_frantiska_novotna_1825", "skrdlovice_umrti_frantiska_novotna_1828"]),
 ]
 ISSUES = [
+    ("Kdy a od koho získali Vytlačilovi škrdlovické čp. 37?",
+     "V roce 1823 je zde sedlák Jakub Novotný. Svatba Františka Vytlačila roku 1831 uvádí čp. 37 a roku 1834 tu byl sedlákem. Převodní listinu ani případného dalšího držitele zatím neznáme."),
     ("Kdo byli rodiče Víta Novotného a odkud pocházela jeho žena Anna?",
      "Nejstarší zatím známý zápis o páru je křest Bernarda z roku 1683. Výslovný údaj o Vítově obci máme z pohřbu Bernarda roku 1687. Křty starších Novotných v Polničce a Škrdlovicích jejich vzájemnou příbuznost zatím nedokládají."),
     ("Kdy se narodil Jakub Novotný a kdo byla jeho matka?",
@@ -124,7 +127,7 @@ ISSUES = [
     ("Zachycují zápisy z 25. a 28. února 1754 stejný křest?",
      "Oba uvádějí Kateřinu, otce Pavla ze Škrdlovic a kněze Servula. Liší se v datu a v kmotře a svědcích."),
     ("Který zápis narození patří Erhardově matce Kateřině?",
-     "Kandidátka z roku 1822 má odpovídající rodiče. Sčítání 1890 uvádí 20. 11. 1829, věk při pravděpodobném úmrtí v roce 1894 by ukazoval přibližně na rok 1828."),
+     "Přípis o úmrtí 1. 12. 1894, rodiče, dům a sčítání 1880 podporují zápis z čp. 37 z roku 1822. Stále chybí vysvětlení data 20. 11. 1829 ve sčítání 1890 a věku 66 let v úmrtní matrice."),
     ("Patří zápis z roku 1787 Tomášovi, který se ženil v Polničce?",
      "Shoduje se otec, dům a přibližný věk. Datum 28. 3. 1787 je ověřené, samostatné dny narození a křtu dosud neznáme."),
     ("Je Kateřina Havelková z roku 1828 matkou Barbory?",
